@@ -25,6 +25,6 @@ I am a geodesist and InSAR researcher specializing in SAR-based surface deformat
 <strong>Education</strong><br>
 •	<strong>M.Sc. in Geodesy</strong><br>
 K. N. Toosi University of Technology, Iran | 2018<br>
-Thesis: <i>A Feasibility Study on the Application of InSAR for Surveying in Open Pit Mines</i> [In Persian]<br><br>
+Thesis: A Feasibility Study on the Application of InSAR for Surveying in Open Pit Mines [In Persian]<br><br>
 •	<strong>B.Sc. in Surveying Engineering</strong><br>
 Eyn Ol Ghozat Higher Education Institute, Iran | 2016
