@@ -37,4 +37,4 @@ author_profile: true
 
 ## Languages
 ---
-Azerbaijani (Native), Persian (Native), English (Professional Working Proficiency)
+- Azerbaijani (Native), Persian (Native), English (Professional Working Proficiency)
