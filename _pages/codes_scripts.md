@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Codes & Scripts"
+title: "Codes and Scripts"
 show_title: false
 permalink: /codes_scripts/
 author_profile: true
