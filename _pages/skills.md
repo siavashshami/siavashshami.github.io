@@ -6,45 +6,35 @@ permalink: /skills/
 author_profile: true
 
 ---
-## InSAR & SAR Remote Sensing
+## InSAR and SAR Processing
 ---
-- SAR Data: Sentinel-1, ENVISAT, ALOS-1/2, ERS-1/2
-- InSAR Methods: PS-InSAR, SBAS, NSBAS, DInSAR
-- InSAR Processing: Multilooking, noise reduction, interferogram generation, network design and optimization
-- Error Characterization & Correction: Atmospheric correction (ERA5, GACOS), filtering, phase-bias analysis
-- Software & Processing Tools: StaMPS/MTI, GMTSAR, MintPy, ISCE, LiCSBAS, SNAP, DORIS, ROI_PAC
+- Data: Sentinel-1, ENVISAT, ALOS-1/2, ERS-1/2
+- Methods: PS-InSAR, SBAS, NSBAS, DInSAR
+- Software: StaMPS/MTI, GMTSAR, MintPy, ISCE, LiCSBAS, SNAP, DORIS, ROI_PAC
 
 
-## Geodesy & Geodetic Techniques
+## Geodesy and Geodetic Techniques
 ---
-- Satellite Geodesy and Physical Geodesy
-- GNSS: Dual-Frequency GNSS
-- Levelling and Topographic Surveying
-- Total Station and Nivo
-- Surveying & Geospatial Software: Civil 3D, Global Mapper, RTKLIB
+- Satellite Geodesy and Physical Geodesy, Dual-Frequency GNSS, Levelling and Topographic Surveying, Total Station and Nivo
+- Software: Civil 3D, Global Mapper, RTKLIB
 
 
-## Remote Sensing & Environmental Applications
+## Remote Sensing
 ---
 - Applications: Soil Moisture, Groundwater Storage, Precipitation, Land Cover, Air Pollution, Climate change, Soil Erosion
-- Data & Products: Landsat, Sentinel-1/2, MODIS, GRACE, Well Data, CHIRPS, TRMM, Sentinel-5P/TROPOMI 
+- Data: Landsat, Sentinel-1/2, MODIS, GRACE, Well Data, CHIRPS, TRMM, Sentinel-5P/TROPOMI 
 
 
-## AI & Data Analysis
+## Machine Learning and Deep Learning
 ---
-- Machine Learning: Random Forest, XGBoost, SVM, Linear Regression, Lasso Regression
-- Deep Learning: RNN, LSTM
+- Random Forest, XGBoost, SVM, Linear Regression, Lasso Regression, RNN, LSTM
 
 
 ## Programming & GIS
 ---
-- Programming & Data Analysis: Python (NumPy, Pandas, Matplotlib)
-- GIS & Remote Sensing Platforms: QGIS, Google Earth Engine
-- Operating Systems: Linux (Ubuntu)
+- Python (NumPy, Pandas, Matplotlib), QGIS, Google Earth Engine, Linux (Ubuntu)
 
 
 ## Languages
 ---
-Azerbaijani: Native<br>
-Persian: Native<br>
-English: Professional Working Proficiency
+Azerbaijani (Native), Persian (Native), English (Professional Working Proficiency)
