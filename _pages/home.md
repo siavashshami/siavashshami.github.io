@@ -18,10 +18,10 @@ I am a geodesist and InSAR researcher specializing in SAR-based surface deformat
 •	InSAR Time-Series Analysis, Network Design, and Error Characterization<br>
 •	Geohazards and Natural & Anthropogenic Deformation<br>
 •	Environmental and Climate Applications of Remote Sensing<br>
-•	Machine Learning and Deep Learning for Geodesy and Earth Observation<br>
+•	Machine Learning and Deep Learning for Geodesy and Earth Observation<br><br>
 <strong>Education</strong><br>
-•	M.Sc. in Geodesy<br>
+•	<strong>M.Sc. in Geodesy</strong><br>
 K. N. Toosi University of Technology, Iran | 2018<br>
-Thesis: <i>A Feasibility Study on the Application of InSAR for Surveying in Open Pit Mines</i> [In Persian]
-•	B.Sc. in Surveying Engineering<br>
+Thesis: <i>A Feasibility Study on the Application of InSAR for Surveying in Open Pit Mines</i> [In Persian]<br><br>
+•	<strong>B.Sc. in Surveying Engineering</strong><br>
 Eyn Ol Ghozat Higher Education Institute, Iran | 2016
