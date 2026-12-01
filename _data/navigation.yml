@@ -6,12 +6,15 @@ main:
 
   - title: "Experiences"
     url: /experiences/
-
+    
+  - title: "Academic Service"
+    url: /academic_service/
+    
   - title: "Skills"
     url: /skills/ 
     
   - title: "Publications"
     url: /publications/   
     
-  - title: "Codes & Scripts"
+  - title: "Codes and Scripts"
     url: /codes_scripts/
